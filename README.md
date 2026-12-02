@@ -8,6 +8,8 @@
 
 [View the Cat and Dog DCGAN Report](https://marcherizalsanam-max.github.io/cat-and-dog/)
 
+[Open the Cat and Dog DCGAN Report (PDF)](https://github.com/marcherizalsanam-max/cat-and-dog/blob/main/docs/Cat_and_Dog_DCGAN_Report.pdf)
+
 ## 01 Overview
 
 This project trains a Deep Convolutional Generative Adversarial Network (DCGAN) on cat and dog images from CIFAR-10. The generator converts random noise into a 64 × 64 RGB image. It learns from both species together and receives only noise as input.
