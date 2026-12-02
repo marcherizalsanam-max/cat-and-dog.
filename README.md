@@ -5,12 +5,7 @@
 [Overview](#01-overview) · [Research questions](#02-research-questions) · [Dataset](#03-dataset) · [Methodology](#04-methodology) · [Results & figures](#05-results--figures) · [Discussion](#06-discussion) · [What we learned](#07-what-we-learned) · [Conclusion](#08-conclusion) · [Reproduce](#09-reproduce) · [References](#10-references)
 
 ## Final Project Report
-
-[View the Cat and Dog DCGAN Report](https://marcherizalsanam-max.github.io/cat-and-dog/)
-
-[Open the Cat and Dog DCGAN Report (PDF)](https://github.com/marcherizalsanam-max/cat-and-dog/blob/main/docs/Cat_and_Dog_DCGAN_Report.pdf)
-
-[Open the Cat and Dog DCGAN Report (PDF)](https://github.com/marcherizalsanam-max/document.pdf/blob/main/docs/Cat_and_Dog_DCGAN_Report.pdf)
+https://isackf.github.io/oseeb310-final-report-page/
 
 ## 01 Overview
 
